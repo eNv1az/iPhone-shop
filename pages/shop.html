@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Apple iPhone 16 Series</title>
+  <link rel="stylesheet" href="../css/shop.css">
+  <link rel="icon" href="../img/apple.png">
+</head>
+
+<body>
+
+  <header>
+    <nav>
+      <a href="../index.html">Home</a>
+      <a href="blog.html">Blog</a>
+      <a href="shop.html" class="active">Shop</a>
+      <a href="about.html">Info</a>
+      <a class="log" href="login.html">Login</a>
+    </nav>
+
+    <div class="header-right">
+      <button class="cart-icon-btn" onclick="toggleCart()">
+        🛒
+        <span class="cart-badge" id="cartBadge">0</span>
+      </button>
+      <img class="logo" src="../img/apple.png" alt="Apple Logo" width="30">
+    </div>
+  </header>
+
+  <div class="cart-overlay" id="cartOverlay" onclick="toggleCart()"></div>
+
+  <aside class="cart-sidebar" id="cartSidebar">
+    <div class="cart-header">
+      <h2>Корзина</h2>
+      <button class="cart-close" onclick="toggleCart()">✕</button>
+    </div>
+    <div class="cart-items" id="cartItems">
+      <p class="cart-empty">Корзина пуста</p>
+    </div>
+    <div class="cart-footer" id="cartFooter" style="display:none;">
+      <div class="cart-total">Итого: <span id="cartTotal">0</span> ₽</div>
+      <button class="btn-checkout">Оформить заказ</button>
+      <button class="btn-clear" onclick="clearCart()">Очистить корзину</button>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast"></div>
+
+  <p class="ex">Explore the lineup.</p>
+
+  <section class="shop-container">
+
+    <div class="product" data-name="iPhone 16 Pro Max" data-price="129990" data-img="../img/iphone_16_pro_white.webp">
+      <img src="../img/iphone_16_pro_white.webp" alt="iPhone 16 Pro Max">
+      <h3>iPhone 16 Pro Max</h3>
+      <p>8 ГБ/ 256 ГБ/ Single SIM/ Белый Титан</p>
+      <p class="price">1449 €</p>
+      <button class="button-buy" onclick="addToCart(this)">КУПИТЬ</button>
+    </div>
+
+    <div class="product" data-name="iPhone 16 Pro" data-price="109990" data-img="../img/iphone_16_pro_max_white.webp">
+      <img src="../img/iphone_16_pro_max_white.webp" alt="iPhone 16 Pro">
+      <h3>iPhone 16 Pro</h3>
+      <p>8 ГБ/ 256 ГБ/ Single SIM/ Белый Титан</p>
+      <p class="price">1249 €</p>
+      <button class="button-buy" onclick="addToCart(this)">КУПИТЬ</button>
+    </div>
+
+    <div class="product" data-name="iPhone 16 Plus" data-price="89990" data-img="../img/apple16plus-white.webp">
+      <img src="../img/apple16plus-white.webp" alt="iPhone 16 Plus">
+      <h3>iPhone 16 Plus</h3>
+      <p>8 ГБ/ 256 ГБ/ Single SIM/ Белый</p>
+      <p class="price">999 €</p>
+      <button class="button-buy" onclick="addToCart(this)">КУПИТЬ</button>
+    </div>
+
+    <div class="product" data-name="iPhone 16" data-price="79990" data-img="../img/iphone_16_white.webp">
+      <img src="../img/iphone_16_white.webp" alt="iPhone 16">
+      <h3>iPhone 16</h3>
+      <p>8 ГБ/ 256 ГБ/ Single SIM/ Белый</p>
+      <p class="price">899 €</p>
+      <button class="button-buy" onclick="addToCart(this)">КУПИТЬ</button>
+    </div>
+
+  </section>
+
+  <footer>
+    &copy; 2025 iPhone Store. All rights reserved.
+  </footer>
+
+<script src="../js/cart.js"></script>
+
+</body>
+</html>
